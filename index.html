@@ -1,0 +1,106 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Manipulation</title>
+    <script src="./index.js" defer></script>
+</head>
+
+<body>
+    <h1>SIMPLE CALCULATOR</h1>
+    <form>
+        <input id="first-numbers" type="number" />
+        <br />
+        <br />
+        <input id="second-numbers" type="number" />
+        <br />
+        <button type="submit" onclick="AddNumbers()" id="add-btn">Add</button>
+        <br />
+        <br />
+        <select id="operator">
+            <option value="+">Addition</option>
+            <option value="_">subtract</option>
+            <option value="*">multiply</option>
+            <option value="/">division</option>
+        </select>
+    </form>
+    <script>
+        const firstInput = document.getElementById("first-numbers")
+        const secondInput = document.getElementById("second-numbers")
+
+        function AddNumbers(e) {
+            e.preventDefault();
+
+            let firstValue = firstInput.value
+            let secondValue = secondInput.value
+            console.log(firstValue)
+            console.log(secondValue)
+            let sum = Numbers(firstValue) + Numbers(secondValue)
+            console.log(sum);
+        }
+    </script>
+</body>
+
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Manipulation</title>
+    <script src="./index.js" defer></script>
+</head>
+
+<body>
+    <h1>SIMPLE CALCULATOR</h1>
+    <form>
+        <input id="first-numbers" type="number" />
+        <br />
+        <br />
+        <input id="second-numbers" type="number" />
+        <br />
+        <button type="submit" onclick="AddNumbers(event)" id="add-btn">Add</button>
+        <br />
+        <br />
+        <select id="operator">
+            <option value="+">Addition</option>
+            <option value="-">subtract</option>
+            <option value="*">multiply</option>
+            <option value="/">division</option>
+        </select>
+    </form>
+
+    <script>
+        const firstInput = document.getElementById("first-numbers")
+        const secondInput = document.getElementById("second-numbers")
+        const operatorInput=document.getElementById("operator")
+
+        function AddNumbers(e) {
+            e.preventDefault()
+
+            let firstValue = Number(firstInput.value)
+            let secondValue = Number(secondInput.value)
+            let operatorValue= operatorInput.value
+            if (operatorValue ==="+"){
+                let sum = firstValue + secondValue
+                console.log(sum)
+            }
+            else if (operatorValue ==="-"){
+                let sum = firstValue - secondValue
+                console.log(sum)
+            }
+            else if (operatorValue ==="*"){
+                let sum = firstValue * secondValue
+                console.log(sum)
+            }else{
+                let sum = firstValue / secondValue
+                console.log(sum)
+            }
+        }
+    </script>
+</body>
+
+</html>
